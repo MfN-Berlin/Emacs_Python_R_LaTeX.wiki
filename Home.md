@@ -1,6 +1,7 @@
 # Keyboard shortcuts
 
-Common operations
+## Common operations
+
 | Keybinding | Command          |
 | ---------- | ---------------- |
 | Ctrl-c, Ctrl-v, Ctrl-x     | Copy, Paste, Cut |
