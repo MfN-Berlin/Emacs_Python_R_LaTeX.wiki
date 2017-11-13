@@ -12,11 +12,13 @@
 | Keybinding | Command          |
 | ---------- | ---------------- |
 | Ctrl-c, Ctrl-v, Ctrl-x     | Copy, Paste, Cut |
+| Ctrl.z     | Undo             |
 | Ctrl-s     | Search           |
 | Alt-%      | Search and replace (y = replace once, ! = replace all) |
 | Alt-H      | Select all       |
 | Ctrl-down/up | Move cursor to next empty line |
 | Ctrl-right/left | Move cursor to next word    |
+| Esc Esc Esc | Cancel command |
 
 ## User interface
 
