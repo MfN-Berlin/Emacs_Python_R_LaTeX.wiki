@@ -1,1 +1,1 @@
-https://github.com/AlvaroOrtizTroncoso/emacs_python_R/wiki
+https://github.com/AlvaroOrtizTroncoso/Emacs_Python_R_LaTeX/wiki
